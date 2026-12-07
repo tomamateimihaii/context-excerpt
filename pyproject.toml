@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "context-excerpt"
+version = "0.1.0"
+description = "Collect selected source lines into a Markdown agent handoff"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+context-excerpt = "context_excerpt:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["context_excerpt"]
